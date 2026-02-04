@@ -1,0 +1,8 @@
+{
+  "name": "Aroma & Beans Coffee House",
+  "description": "A sophisticated full-stack coffee shop experience with smart AI-driven menu exploration, order management, and real-time analytics for admins.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
